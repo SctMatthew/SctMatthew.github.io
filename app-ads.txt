@@ -1,0 +1,4 @@
+# DevDebt Tycoon — Google AdMob app-ads.txt
+# Appena crei il tuo account gratuito su admob.google.com,
+# sostituisci pub-0000000000000000 con il tuo vero Publisher ID AdMob e togli il '#' iniziale:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

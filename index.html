@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SctMatthew — Studente &amp; Indie Game Developer</title>
+  <meta name="description" content="Sito ufficiale di SctMatthew: studente appassionato di programmazione, 3D e sviluppo videogiochi Android. Scopri DevDebt Tycoon." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-monogram">SM</div>
+        <div>Sct<span>Matthew</span></div>
+      </a>
+      <nav class="nav-links">
+        <a href="#chi-sono" data-i18n="nav_about">Chi Sono</a>
+        <a href="#gioco" data-i18n="nav_game">DevDebt Tycoon</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
+      </nav>
+      <div class="lang-switch" aria-label="Language">
+        <button class="lang-btn active" id="btn-it" onclick="setLang('it')">
+          <img src="assets/flag_it.png" alt="IT" /> IT
+        </button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">
+          <img src="assets/flag_en.png" alt="EN" /> EN
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- CHI SONO (HERO COMPATTO) -->
+    <section class="hero" id="chi-sono">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill-badge">
+            <span class="pill-dot"></span>
+            <span data-i18n="hero_pill">STUDENTE &amp; INDIE GAME DEVELOPER</span>
+          </div>
+          <h1>
+            <span data-i18n="hero_hi">Ciao, sono</span> <span class="accent">SctMatthew</span><span class="cursor">_</span>
+          </h1>
+          <p class="tagline" data-i18n="hero_tagline">Studente, sviluppatore indie e appassionato di tecnologia e 3D.</p>
+          <p class="hero-desc" data-i18n="hero_desc">
+            Studio e sviluppo videogiochi mobile nel tempo libero, curando personalmente ogni dettaglio: dalla programmazione in Godot Engine alla modellazione 3D in Blender, fino al design dell'interfaccia per smartphone.
+          </p>
+          <div class="skill-pills">
+            <span class="skill-pill">Godot 4</span>
+            <span class="skill-pill">Blender 3D</span>
+            <span class="skill-pill">Android</span>
+            <span class="skill-pill">Game Design</span>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#gioco" data-i18n="cta_game">Scopri il mio Gioco</a>
+            <a class="btn btn-outline" href="https://github.com/SctMatthew" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="showcase-card">
+            <div class="showcase-top-label" data-i18n="featured_tag">IL MIO PRIMO PROGETTO ANDROID</div>
+            <img class="room-img" src="assets/cameretta.png" alt="DevDebt Tycoon 3D Room" />
+            <div class="showcase-footer">
+              <div class="showcase-app">
+                <img src="assets/icon.png" alt="DevDebt Tycoon Icon" />
+                <div>
+                  <strong>DevDebt Tycoon</strong>
+                  <small data-i18n="card_sub">In arrivo su Google Play • 6 Lingue</small>
+                </div>
+              </div>
+              <a class="lang-count-pill" href="devdebt.html" data-i18n="card_more">DETTAGLI &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IL MIO GIOCO: DEVDEBT TYCOON -->
+    <section id="gioco">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="game_kicker">IL MIO GIOCO • ANDROID</div>
+          <h2>DevDebt Tycoon</h2>
+          <p data-i18n="game_desc">
+            Un gestionale IT 3D isometrico: parti da una piccola cameretta con 0 BTC, risolvi ticket interattivi, difendi la tua rete dagli attacchi informatici e trasforma la tua startup in una Holding Tech con 4 aziende diverse.
+          </p>
+        </div>
+
+        <div class="grid-3" style="margin-bottom: 22px;">
+          <article class="card">
+            <div class="feature-num">01</div>
+            <h3 data-i18n="f1_t">Uffici 3D &amp; Arredo</h3>
+            <p data-i18n="f1_d">Potenzia PC, server e postazioni team fino allo stadio Quantum, sposta i mobili e guarda i tuoi dipendenti al lavoro.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-num">02</div>
+            <h3 data-i18n="f2_t">Ticket IT &amp; Difesa Cyber</h3>
+            <p data-i18n="f2_d">Risolvi minigiochi rapidi dal tuo PC aziendale per salire di grado e ferma attacchi Trojan e Malware per ricompense extra.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-num">03</div>
+            <h3 data-i18n="f3_t">DevTrade &amp; 4 Aziende</h3>
+            <p data-i18n="f3_d">Investi sul mercato tech, fai IPO per ottenere Azioni del Fondatore e sblocca 4 settori esclusivi con dividendi globali.</p>
+          </article>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <div class="coin-header">
+              <img src="assets/btc.png" alt="BTC" />
+              <div>
+                <span class="coin-tag" style="background: rgba(56,189,248,0.14); color:#38bdf8;">BTC • 7 TIER</span>
+                <h3>IT &amp; Cloud</h3>
+              </div>
+            </div>
+            <p data-i18n="d1">Dalla cameretta al Campus Tech Unicorn.</p>
+          </article>
+
+          <article class="card">
+            <div class="coin-header">
+              <img src="assets/ai_coin.png" alt="AI Token" />
+              <div>
+                <span class="coin-tag" style="background: rgba(192,132,252,0.14); color:#c084fc;">TOKEN • 5 TIER</span>
+                <h3>AI &amp; Neural Lab</h3>
+              </div>
+            </div>
+            <p data-i18n="d2">Cluster GPU, raffreddamento a liquido e reti neurali.</p>
+          </article>
+
+          <article class="card">
+            <div class="coin-header">
+              <img src="assets/cyber_coin.png" alt="Cyber Shield" />
+              <div>
+                <span class="coin-tag" style="background: rgba(244,63,94,0.14); color:#f43f5e;">SHIELD • 5 TIER</span>
+                <h3>Cybersecurity Corp</h3>
+              </div>
+            </div>
+            <p data-i18n="d3">SOC Bunker, firewall hardware e difesa globale.</p>
+          </article>
+
+          <article class="card">
+            <div class="coin-header">
+              <img src="assets/quantum_coin.png" alt="Quantum Qubit" />
+              <div>
+                <span class="coin-tag" style="background: rgba(253,224,71,0.14); color:#fde047;">QUBIT • 5 TIER</span>
+                <h3>Quantum &amp; Space</h3>
+              </div>
+            </div>
+            <p data-i18n="d4">Criostati Qubit, laser ottici e osservatorio satellitare.</p>
+          </article>
+        </div>
+
+        <div class="cta-row" style="justify-content: center; margin-top: 30px;">
+          <a class="btn btn-primary" href="devdebt.html" data-i18n="cta_full">Scheda Completa del Gioco</a>
+          <a class="btn btn-outline" href="privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> <strong>SctMatthew</strong>. <span data-i18n="footer_rights">Tutti i diritti riservati.</span></div>
+      <div class="footer-links">
+        <a href="devdebt.html">DevDebt Tycoon</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="app-ads.txt">app-ads.txt</a>
+        <a href="https://github.com/SctMatthew" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const I18N = {
+      it: {
+        nav_about: "Chi Sono",
+        nav_game: "DevDebt Tycoon",
+        nav_privacy: "Privacy Policy",
+        hero_pill: "STUDENTE & INDIE GAME DEVELOPER",
+        hero_hi: "Ciao, sono",
+        hero_tagline: "Studente, sviluppatore indie e appassionato di tecnologia e 3D.",
+        hero_desc: "Studio e sviluppo videogiochi mobile nel tempo libero, curando personalmente ogni dettaglio: dalla programmazione in Godot Engine alla modellazione 3D in Blender, fino al design dell'interfaccia per smartphone.",
+        cta_game: "Scopri il mio Gioco",
+        featured_tag: "IL MIO PRIMO PROGETTO ANDROID",
+        card_sub: "In arrivo su Google Play • 6 Lingue",
+        card_more: "DETTAGLI →",
+        game_kicker: "IL MIO GIOCO • ANDROID",
+        game_desc: "Un gestionale IT 3D isometrico: parti da una piccola cameretta con 0 BTC, risolvi ticket interattivi, difendi la tua rete dagli attacchi informatici e trasforma la tua startup in una Holding Tech con 4 aziende diverse.",
+        f1_t: "Uffici 3D & Arredo",
+        f1_d: "Potenzia PC, server e postazioni team fino allo stadio Quantum, sposta i mobili e guarda i tuoi dipendenti al lavoro.",
+        f2_t: "Ticket IT & Difesa Cyber",
+        f2_d: "Risolvi minigiochi rapidi dal tuo PC aziendale per salire di grado e ferma attacchi Trojan e Malware per ricompense extra.",
+        f3_t: "DevTrade & 4 Aziende",
+        f3_d: "Investi sul mercato tech, fai IPO per ottenere Azioni del Fondatore e sblocca 4 settori esclusivi con dividendi globali.",
+        d1: "Dalla cameretta al Campus Tech Unicorn.",
+        d2: "Cluster GPU, raffreddamento a liquido e reti neurali.",
+        d3: "SOC Bunker, firewall hardware e difesa globale.",
+        d4: "Criostati Qubit, laser ottici e osservatorio satellitare.",
+        cta_full: "Scheda Completa del Gioco",
+        footer_rights: "Tutti i diritti riservati."
+      },
+      en: {
+        nav_about: "About Me",
+        nav_game: "DevDebt Tycoon",
+        nav_privacy: "Privacy Policy",
+        hero_pill: "STUDENT & INDIE GAME DEVELOPER",
+        hero_hi: "Hi, I'm",
+        hero_tagline: "Student, indie developer, and 3D & tech enthusiast.",
+        hero_desc: "I study and build mobile games in my spare time, crafting every part myself — from coding in Godot Engine and 3D modeling in Blender to mobile UI design.",
+        cta_game: "Check Out My Game",
+        featured_tag: "MY FIRST ANDROID PROJECT",
+        card_sub: "Coming Soon on Google Play • 6 Languages",
+        card_more: "DETAILS →",
+        game_kicker: "MY GAME • ANDROID",
+        game_desc: "An isometric 3D IT Tycoon: start in a tiny bedroom with 0 BTC, solve interactive tickets, stop live cyber attacks, and grow your startup into a 4-company Tech Holding.",
+        f1_t: "3D Offices & Decor",
+        f1_d: "Upgrade PCs, servers, and team desks up to Quantum tier, move furniture freely, and watch your team work live.",
+        f2_t: "IT Tickets & Cyber Defense",
+        f2_d: "Solve fast minigames on your desktop PC to rank up and stop Trojan & Malware attacks for bonus rewards.",
+        f3_t: "DevTrade & 4 Companies",
+        f3_d: "Trade tech assets, go public via IPO for Founder Shares, and unlock 4 unique divisions with global dividends.",
+        d1: "From a bedroom desk to a Unicorn Tech Campus.",
+        d2: "GPU clusters, liquid cooling, and neural networks.",
+        d3: "SOC Bunker, hardware firewalls, and global defense.",
+        d4: "Qubit cryostats, optical lasers, and satellite lab.",
+        cta_full: "Full Game Page",
+        footer_rights: "All rights reserved."
+      }
+    };
+    function setLang(code) {
+      const dict = I18N[code] || I18N.it;
+      document.documentElement.lang = code;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (dict[k]) el.textContent = dict[k];
+      });
+      document.getElementById('btn-it').classList.toggle('active', code === 'it');
+      document.getElementById('btn-en').classList.toggle('active', code === 'en');
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('en')) setLang('en');
+  </script>
+</body>
+</html>

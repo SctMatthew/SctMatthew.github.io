@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevDebt Tycoon — Build Your Tech Empire</title>
+  <meta name="description" content="DevDebt Tycoon: parti da una cameretta IT con 0 BTC, risolvi ticket, difendi i server dagli attacchi cyber e costruisci una Holding Tech globale su Android." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="DevDebt Tycoon Icon" />
+        <div>DevDebt <span>Tycoon</span></div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="#divisions" data-i18n="nav_divisions">Aziende</a>
+        <a href="#features" data-i18n="nav_features">Funzionalità</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
+      </nav>
+      <div class="lang-switch" aria-label="Language">
+        <button class="lang-btn active" id="btn-it" onclick="setLang('it')">
+          <img src="assets/flag_it.png" alt="IT" /> IT
+        </button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">
+          <img src="assets/flag_en.png" alt="EN" /> EN
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill-badge">
+            <span class="pill-dot"></span>
+            <span data-i18n="hero_pill">ANDROID TYCOON • IN ARRIVO SU GOOGLE PLAY</span>
+          </div>
+          <h1>
+            <span class="accent">DevDebt Tycoon</span><span class="cursor">_</span>
+          </h1>
+          <p class="tagline" data-i18n="hero_tagline">Il debito tecnico si paga.</p>
+          <p class="hero-desc" data-i18n="hero_desc">
+            Parti da una piccola cameretta con 0 BTC, risolvi ticket IT interattivi, potenzia la tua postazione 3D, difendi la rete dagli attacchi informatici e trasforma la tua startup in una Holding Tech con 4 divisioni globali.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#features" data-i18n="cta_discover">Scopri il Gioco</a>
+            <a class="btn btn-outline" href="privacy.html" data-i18n="cta_privacy">Privacy Policy</a>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="showcase-card">
+            <img class="room-img" src="assets/cameretta.png" alt="DevDebt Tycoon 3D Room" />
+            <div class="showcase-footer">
+              <div class="showcase-app">
+                <img src="assets/icon.png" alt="DevDebt Tycoon Logo" />
+                <div>
+                  <strong>DevDebt Tycoon</strong>
+                  <small data-i18n="card_sub">Idle Tech Tycoon &amp; IT Minigames</small>
+                </div>
+              </div>
+              <span class="lang-count-pill" data-i18n="card_langs">6 LINGUE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="divisions">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="div_kicker">HOLDING MULTI-AZIENDA</div>
+          <h2 data-i18n="div_title">4 Settori Tech da Fondare e Scalare</h2>
+          <p data-i18n="div_desc">
+            Fai IPO, ottieni Azioni del Fondatore e sblocca nuove divisioni aziendali con stanze 3D esclusive, macchinari dedicati e dividendi passivi globali.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <div class="coin-header">
+              <img src="assets/btc.png" alt="BTC Coin" />
+              <div>
+                <span class="coin-tag" style="background: rgba(56,189,248,0.14); color:#38bdf8;">BTC • 7 TIER</span>
+                <h3>IT &amp; Cloud Solutions</h3>
+              </div>
+            </div>
+            <p data-i18n="div_1">Dalla cameretta al Campus Tech Unicorn con sala server, reparto team e ufficio CEO personalizzabile.</p>
+          </article>
+
+          <article class="card">
+            <div class="coin-header">
+              <img src="assets/ai_coin.png" alt="AI Token" />
+              <div>
+                <span class="coin-tag" style="background: rgba(192,132,252,0.14); color:#c084fc;">TOKEN • 5 TIER</span>
+                <h3>AI &amp; Neural Lab</h3>
+              </div>
+            </div>
+            <p data-i18n="div_2">GPU Cluster, raffreddamento a liquido, reti neurali, stazioni robotiche e minigiochi dedicati a CPU e cooling.</p>
+          </article>
+
+          <article class="card">
+            <div class="coin-header">
+              <img src="assets/cyber_coin.png" alt="Cyber Shield" />
+              <div>
+                <span class="coin-tag" style="background: rgba(244,63,94,0.14); color:#f43f5e;">SHIELD • 5 TIER</span>
+                <h3>Cybersecurity Corp</h3>
+              </div>
+            </div>
+            <p data-i18n="div_3">SOC Bunker, firewall hardware, Red Team e difesa globale con decrittazione cifrari e regole firewall.</p>
+          </article>
+
+          <article class="card">
+            <div class="coin-header">
+              <img src="assets/quantum_coin.png" alt="Quantum Qubit" />
+              <div>
+                <span class="coin-tag" style="background: rgba(253,224,71,0.14); color:#fde047;">QUBIT • 5 TIER</span>
+                <h3>Quantum &amp; Space Lab</h3>
+              </div>
+            </div>
+            <p data-i18n="div_4">Criostati Qubit, laser ottici e osservatorio satellitare con sfide quantistiche e allineamento orbitale.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="feat_kicker">GAMEPLAY 3D &amp; STRATEGIA</div>
+          <h2 data-i18n="feat_title">Tutto ciò che ami dei Tycoon, con veri minigiochi IT</h2>
+          <p data-i18n="feat_desc">
+            Ogni decisione conta: gestisci l'economia della sede, rispondi alle emergenze e fai crescere la tua carriera da Stagista a CEO Unicorn.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="feature-num">01</div>
+            <h3 data-i18n="f1_t">Stanze 3D Isometriche Arredabili</h3>
+            <p data-i18n="f1_d">Sposta e ruota i mobili nella tua sede 3D, potenzia PC, server e postazioni team fino allo stadio Quantum e guarda i tuoi dipendenti al lavoro.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-num">02</div>
+            <h3 data-i18n="f2_t">Difesa Cyber &amp; Ticket Interattivi</h3>
+            <p data-i18n="f2_d">Risolvi ticket IT rapidi sul tuo PC aziendale per salire di grado e respingi attacchi Trojan e Malware in tempo reale per incassare premi extra.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-num">03</div>
+            <h3 data-i18n="f3_t">Mercato DevTrade &amp; Investitori VIP</h3>
+            <p data-i18n="f3_d">Investi sul mercato tech con modalità Classica e Trading Rapido, accetta round di finanziamento dagli investitori e continua a guadagnare anche offline.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> <strong>DevDebt Tycoon</strong> — SctMatthew. <span data-i18n="footer_rights">Tutti i diritti riservati.</span></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
+        <a href="app-ads.txt">app-ads.txt</a>
+        <a href="https://github.com/SctMatthew" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const I18N = {
+      it: {
+        nav_divisions: "Aziende",
+        nav_features: "Funzionalità",
+        nav_privacy: "Privacy Policy",
+        hero_pill: "ANDROID TYCOON • IN ARRIVO SU GOOGLE PLAY",
+        hero_tagline: "Il debito tecnico si paga.",
+        hero_desc: "Parti da una piccola cameretta con 0 BTC, risolvi ticket IT interattivi, potenzia la tua postazione 3D, difendi la rete dagli attacchi informatici e trasforma la tua startup in una Holding Tech con 4 divisioni globali.",
+        cta_discover: "Scopri il Gioco",
+        cta_privacy: "Privacy Policy",
+        card_sub: "Idle Tech Tycoon & IT Minigames",
+        card_langs: "6 LINGUE",
+        div_kicker: "HOLDING MULTI-AZIENDA",
+        div_title: "4 Settori Tech da Fondare e Scalare",
+        div_desc: "Fai IPO, ottieni Azioni del Fondatore e sblocca nuove divisioni aziendali con stanze 3D esclusive, macchinari dedicati e dividendi passivi globali.",
+        div_1: "Dalla cameretta al Campus Tech Unicorn con sala server, reparto team e ufficio CEO personalizzabile.",
+        div_2: "GPU Cluster, raffreddamento a liquido, reti neurali, stazioni robotiche e minigiochi dedicati a CPU e cooling.",
+        div_3: "SOC Bunker, firewall hardware, Red Team e difesa globale con decrittazione cifrari e regole firewall.",
+        div_4: "Criostati Qubit, laser ottici e osservatorio satellitare con sfide quantistiche e allineamento orbitale.",
+        feat_kicker: "GAMEPLAY 3D & STRATEGIA",
+        feat_title: "Tutto ciò che ami dei Tycoon, con veri minigiochi IT",
+        feat_desc: "Ogni decisione conta: gestisci l'economia della sede, rispondi alle emergenze e fai crescere la tua carriera da Stagista a CEO Unicorn.",
+        f1_t: "Stanze 3D Isometriche Arredabili",
+        f1_d: "Sposta e ruota i mobili nella tua sede 3D, potenzia PC, server e postazioni team fino allo stadio Quantum e guarda i tuoi dipendenti al lavoro.",
+        f2_t: "Difesa Cyber & Ticket Interattivi",
+        f2_d: "Risolvi ticket IT rapidi sul tuo PC aziendale per salire di grado e respingi attacchi Trojan e Malware in tempo reale per incassare premi extra.",
+        f3_t: "Mercato DevTrade & Investitori VIP",
+        f3_d: "Investi sul mercato tech con modalità Classica e Trading Rapido, accetta round di finanziamento dagli investitori e continua a guadagnare anche offline.",
+        footer_rights: "Tutti i diritti riservati."
+      },
+      en: {
+        nav_divisions: "Companies",
+        nav_features: "Features",
+        nav_privacy: "Privacy Policy",
+        hero_pill: "ANDROID TYCOON • COMING SOON ON GOOGLE PLAY",
+        hero_tagline: "Technical debt must be paid.",
+        hero_desc: "Start in a tiny IT bedroom with 0 BTC, solve interactive tech tickets, upgrade your 3D office, defend your network against cyber attacks, and grow your startup into a global 4-division Tech Holding.",
+        cta_discover: "Explore Game",
+        cta_privacy: "Privacy Policy",
+        card_sub: "Idle Tech Tycoon & IT Minigames",
+        card_langs: "6 LANGUAGES",
+        div_kicker: "MULTI-COMPANY HOLDING",
+        div_title: "4 Tech Divisions to Found & Scale",
+        div_desc: "Go public via IPO, earn Founder Shares, and unlock new corporate divisions with unique 3D headquarters, custom hardware, and global passive dividends.",
+        div_1: "Grow from a bedroom desk to a Unicorn Tech Campus with server rooms, team desks, and a custom CEO office.",
+        div_2: "GPU Clusters, liquid cooling, neural networks, robotics stations, and dedicated CPU & cooling minigames.",
+        div_3: "SOC Bunker, hardware firewalls, Red Team defense, and interactive cipher decryption & firewall challenges.",
+        div_4: "Qubit cryostats, optical lasers, and a satellite observatory featuring quantum & orbital alignment missions.",
+        feat_kicker: "3D GAMEPLAY & STRATEGY",
+        feat_title: "Classic Tycoon Progression Meets Hands-On IT Minigames",
+        feat_desc: "Every choice matters: manage your HQ economy, react to live security alerts, and climb from Unpaid Intern to Unicorn CEO.",
+        f1_t: "Customizable Isometric 3D Rooms",
+        f1_d: "Move and rotate furniture across your 3D headquarters, upgrade PCs and servers up to Quantum tier, and watch your team work live.",
+        f2_t: "Cyber Defense & Interactive Tickets",
+        f2_d: "Solve fast IT tickets on your desktop PC to level up your career and stop live Trojan & Malware attacks for extra rewards.",
+        f3_t: "DevTrade Market & VIP Investors",
+        f3_d: "Trade tech assets in Classic or Quick Trade mode, claim investor funding rounds, and keep earning while offline.",
+        footer_rights: "All rights reserved."
+      }
+    };
+    function setLang(code) {
+      const dict = I18N[code] || I18N.it;
+      document.documentElement.lang = code;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (dict[k]) el.textContent = dict[k];
+      });
+      document.getElementById('btn-it').classList.toggle('active', code === 'it');
+      document.getElementById('btn-en').classList.toggle('active', code === 'en');
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('en')) setLang('en');
+  </script>
+</body>
+</html>
