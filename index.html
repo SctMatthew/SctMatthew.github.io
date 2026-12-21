@@ -9,7 +9,119 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=2" />
+  <style>
+    .dev-term-body {
+      padding: 22px 22px 20px;
+      font-size: 0.84rem;
+      overflow-x: auto;
+    }
+    .dev-term-body > div { white-space: nowrap; }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      background: rgba(13, 27, 46, 0.78);
+      border: 1px solid rgba(56, 217, 255, 0.22);
+      border-radius: 26px;
+      padding: 28px 26px;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .project-card.featured {
+      border: 1.5px solid rgba(62, 255, 139, 0.42);
+      background: linear-gradient(155deg, rgba(14, 34, 58, 0.92), rgba(8, 19, 34, 0.94));
+      box-shadow: 0 20px 46px rgba(0, 0, 0, 0.42), 0 0 32px rgba(62, 255, 139, 0.08);
+    }
+    .project-card.featured:hover {
+      transform: translateY(-4px);
+      border-color: rgba(62, 255, 139, 0.72);
+    }
+    .project-card.coming-soon {
+      border: 1.5px dashed rgba(56, 217, 255, 0.26);
+      background: rgba(10, 22, 38, 0.48);
+    }
+    .project-top { display: flex; align-items: center; gap: 18px; }
+    .project-icon-box {
+      width: 84px;
+      height: 84px;
+      flex-shrink: 0;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 2px solid rgba(62, 255, 139, 0.42);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
+      background: #071222;
+    }
+    .project-icon-box img { width: 84px; height: 84px; object-fit: cover; display: block; }
+    .project-icon-placeholder {
+      width: 84px;
+      height: 84px;
+      flex-shrink: 0;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: rgba(56, 217, 255, 0.65);
+      background: rgba(16, 36, 62, 0.55);
+      border: 1.5px dashed rgba(56, 217, 255, 0.32);
+    }
+    .project-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .project-status.soon {
+      color: #3eff8b;
+      background: rgba(62, 255, 139, 0.12);
+      border: 1px solid rgba(62, 255, 139, 0.38);
+    }
+    .project-status.wip {
+      color: #38d9ff;
+      background: rgba(56, 217, 255, 0.10);
+      border: 1px solid rgba(56, 217, 255, 0.28);
+    }
+    .project-head h3 { font-size: 1.38rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+    .project-desc { color: #9bb7d4; font-size: 0.96rem; line-height: 1.62; }
+    .project-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .project-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #cfe4fb;
+      background: rgba(16, 36, 62, 0.82);
+      border: 1px solid rgba(56, 217, 255, 0.22);
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+    .project-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(56, 217, 255, 0.14);
+    }
+    .project-footer .btn { padding: 11px 20px; font-size: 0.92rem; border-radius: 13px; }
+    @media (max-width: 960px) { .projects-grid { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
   <header class="navbar">
@@ -117,7 +229,7 @@
             <div style="display:flex; flex-direction:column; gap:18px;">
               <div class="project-top">
                 <div class="project-icon-box">
-                  <img src="assets/icon.png" alt="DevDebt Tycoon" />
+                  <img src="assets/icon.png" alt="DevDebt Tycoon" width="84" height="84" />
                 </div>
                 <div class="project-head">
                   <div class="project-status soon">
